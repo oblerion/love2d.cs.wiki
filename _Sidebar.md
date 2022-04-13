@@ -1,8 +1,14 @@
 ## API of class love
-[void window_setmode(w,h)](window_setmode)<br>
+### window
+[void window_setmode(w,h)](window_setmode)
+### keyboard
 [bool keyboard_isDown(keys)](keyboard_isDown)<br>
-[bool keyboard_isUp(keys)](keyboard_isUp)<br>
+[bool keyboard_isUp(keys)](keyboard_isUp)
+### mouse
 [int mouse_getX()](mouse_getX)<br>
 [int mouse_getY()](mouse_getY)<br>
 [bool mouse_isDown(id)](mouse_isDown)
+### graphics
+[Texture2d graphics_newimage(name)](graphics_newimage)<br>
+[void graphics_draw(texture,x,y)](graphics_draw)
 
