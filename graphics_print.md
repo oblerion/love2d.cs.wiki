@@ -1,3 +1,4 @@
+# need to set font before
 ## call
 graphics_print(text,x,y)
 ## parameter
