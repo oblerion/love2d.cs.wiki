@@ -12,6 +12,8 @@
 #### asset
 [Texture2d graphics_newimage(name)](graphics_newimage)<br>
 [SpriteFont graphics_newfont(name)](graphics_newfont)<br>
+#### text
+[void graphics_setfont(spritefont)](graphics_setfont)
 #### draw
 [void graphics_draw(texture,x,y)](graphics_draw)<br>
 #### color
