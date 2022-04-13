@@ -9,9 +9,14 @@
 [int mouse_getY()](mouse_getY)<br>
 [bool mouse_isDown(id)](mouse_isDown)
 ### graphics
+#### asset
 [Texture2d graphics_newimage(name)](graphics_newimage)<br>
+[SpriteFont graphics_newfont(name)](graphics_newfont)<br>
+#### draw
 [void graphics_draw(texture,x,y)](graphics_draw)<br>
+#### color
 [void graphics_setColor(color)](graphics_setColor)<br>
 [void graphics_setAlpha(a)](graphics_setAlpha)<br>
 [void graphics_clear(color)](graphics_clear)<br>
+#### shape
 [void graphics_rect(type,x,y,w,h)](graphics_rect)
