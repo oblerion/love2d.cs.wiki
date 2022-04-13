@@ -13,7 +13,8 @@
 [Texture2d graphics_newimage(name)](graphics_newimage)<br>
 [SpriteFont graphics_newfont(name)](graphics_newfont)<br>
 #### text
-[void graphics_setfont(spritefont)](graphics_setfont)
+[void graphics_setfont(spritefont)](graphics_setfont)<br>
+[void graphics_print(text,x,y,...)](graphics_print)
 #### draw
 [void graphics_draw(texture,x,y)](graphics_draw)<br>
 #### color
