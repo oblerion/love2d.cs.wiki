@@ -12,4 +12,5 @@
 [Texture2d graphics_newimage(name)](graphics_newimage)<br>
 [void graphics_draw(texture,x,y)](graphics_draw)<br>
 [void graphics_setColor(color)](graphics_setColor)<br>
-[void graphics_setAlpha(a)](graphics_setAlpha)
+[void graphics_setAlpha(a)](graphics_setAlpha)<br>
+[void graphics_rect(type,x,y,w,h)](graphics_rect)
