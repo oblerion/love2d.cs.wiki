@@ -16,7 +16,7 @@
 [void graphics_setfont(spritefont)](graphics_setfont)<br>
 [void graphics_print(text,x,y,...)](graphics_print)
 #### draw
-[void graphics_draw(texture,x,y,...)](graphics_draw)<br>
+[void graphics_draw(texture,x,y)](graphics_draw)<br>
 #### color
 [void graphics_setColor(color)](graphics_setColor)<br>
 [void graphics_setAlpha(a)](graphics_setAlpha)<br>
